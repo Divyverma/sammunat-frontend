@@ -8,11 +8,17 @@ import { CiCreditCard2 } from "react-icons/ci";
 
 const Services = () => {
   return (
-    <section id="service" className="bg-[#F4F4F4] w-full min-h-[80vh] px-12 py-10 flex flex-col items-center">
-      <h1 className="text-center text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#1E1E1E] mb-8 leading-tight">
+    <section id="service" className="bg-[#F4F4F4] w-full min-h-[80vh] px-4 md:px-12 py-10 md:py-20 flex flex-col items-center">
+      
+      {/* Heading */}
+      <h1 className="text-center text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#1E1E1E] mb-12 leading-tight max-w-5xl">
         Our Mission Is To Make Your Business Better Through Technology
       </h1>
-      <div className=" w-full grid grid-cols-3 place-items-center gap-y-3">
+
+      {/* Grid Container */}
+      {/* grid-cols-1 (mobile) -> grid-cols-2 (tablet) -> grid-cols-3 (laptop) */}
+      <div className="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center">
+        
         <ServiceCard
           bgColor="bg-[#1E1E1E]"
           textColor="text-[#FFFFFF]"
@@ -64,7 +70,7 @@ const Services = () => {
           iconBg="bg-[#B8FF65]"
           iconColor="text-[#1E1E1E]"
           icon={<CiCreditCard2 />}
-          title="Business Card Desgin"
+          title="Business Card Design"
           body="This is body of the card and this is big"
         />
       </div>

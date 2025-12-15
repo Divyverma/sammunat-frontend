@@ -2,15 +2,25 @@ import React from "react";
 
 const AboutCard = ({ title, body, icon }) => {
   return (
-    <>
-      <div className=" px-5 bg-[#F4F4F4] w-[32%] h-full rounded-3xl flex flex-col justify-center items-start">
-        <div className="flex justify-center items-center font-bold gap-3 mb-6 text-3xl">
-          <h1>{title}</h1>
-          <h1 className="bg-[#B8FF65] p-4 rounded-full">{icon}</h1>
+    <div className="w-full h-full bg-[#F4F4F4] rounded-3xl p-6 md:p-8 flex flex-col justify-start items-start hover:shadow-lg transition-shadow duration-300">
+      
+      {/* Header: Title and Icon */}
+      <div className="w-full flex justify-between items-start gap-4 mb-6">
+        <h1 className="font-bold text-2xl md:text-3xl text-[#1E1E1E] leading-tight mt-2">
+          {title}
+        </h1>
+        
+        {/* Icon Container - shrink-0 prevents squashing */}
+        <div className="shrink-0 bg-[#B8FF65] p-3 md:p-4 rounded-full text-[#1E1E1E] text-2xl md:text-3xl flex items-center justify-center">
+          {icon}
         </div>
-        <p className="text-sm">{body}</p>
       </div>
-    </>
+
+      {/* Body Text */}
+      <p className="text-[#1E1E1E] text-sm md:text-base leading-relaxed opacity-90">
+        {body}
+      </p>
+    </div>
   );
 };
 
